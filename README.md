@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532d,50:16a34a,100:2dd4bf&height=210&section=header&text=Critter%20Chronologer&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Enterprise%20Pet%20Care%20%26%20Smart%20Scheduling%20SaaS%20Backend&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Critter Chronologer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532d,50:16a34a,100:2dd4bf&height=210&section=header&text=Critter%20Chronologer&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Enterprise%20Pet%20Care%20and%20Smart%20Scheduling%20SaaS%20Backend&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Critter Chronologer Banner" />
 
   <br/>
 
