@@ -70,7 +70,7 @@ flowchart LR
     DTO --> Svc["@Transactional Services"]
     Svc --> Repo["Spring Data JPA Repositories"]
     Repo --> ORM["Hibernate ORM + HikariCP"]
-    ORM --> MySQL[("MySQL 8.0 (Port 3306)")]
+    ORM --> MySQL[("MySQL 8.0 - Port 3306")]
     ORM -. "Test Profile" .-> H2[("H2 In-Memory DB")]
 
     style Client fill:#14532d,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
