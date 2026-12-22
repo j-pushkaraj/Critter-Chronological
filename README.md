@@ -1,85 +1,89 @@
-# 🐾 Critter Chronologer
-
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532d,50:16a34a,100:2dd4bf&height=210&section=header&text=Critter%20Chronologer&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Enterprise%20Pet%20Care%20%26%20Smart%20Scheduling%20SaaS%20Backend&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Critter Chronologer Banner" />
 
-![Java](https://img.shields.io/badge/Java-21+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3.5-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-Tested-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
+  <br/>
 
-**A robust, full-featured Software as a Service (SaaS) backend scheduling & pet management system designed for animal daycares, veterinary clinics, and pet care businesses.**
+  <!-- Tech Stack Badges -->
+  <a href="https://openjdk.org/"><img src="https://img.shields.io/badge/Java-21+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21+" /></a>
+  <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-3.3.5-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 3.3.5" /></a>
+  <a href="https://hibernate.org/"><img src="https://img.shields.io/badge/Spring_Data_JPA-Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Spring Data JPA" /></a>
+  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL 8.0+" /></a>
+  <a href="https://maven.apache.org/"><img src="https://img.shields.io/badge/Apache_Maven-3.9+-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" /></a>
+  <a href="https://www.postman.com/"><img src="https://img.shields.io/badge/Postman-Collection-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" /></a>
 
-[Features](#-features) • [Entity Relationship Diagram](#-entity-relationship-diagram) • [API Reference](#-api-reference) • [Getting Started](#-getting-started) • [Testing](#-testing) • [Screenshots](#-project-deliverables--screenshots)
+  <br/>
 
----
+  <!-- GitHub Dynamic Badges -->
+  <a href="https://github.com/j-pushkaraj/Critter-Chronological/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Critter-Chronological?style=for-the-badge&color=16a34a&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/Critter-Chronological/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Critter-Chronological?style=for-the-badge&color=0d9488&logo=github" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Critter-Chronological?style=for-the-badge&color=14532d&logo=files&logoColor=white" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Critter-Chronological?style=for-the-badge&color=2dd4bf&logo=git&logoColor=white" alt="Last Commit" />
+
+  <br/><br/>
+
+  <p>
+    <a href="#overview"><b>Overview</b></a> •
+    <a href="#features"><b>Features</b></a> •
+    <a href="#architecture"><b>Architecture & ERD</b></a> •
+    <a href="#screenshots"><b>Screenshots</b></a> •
+    <a href="#api-reference"><b>API Reference</b></a> •
+    <a href="#tech-stack"><b>Tech Stack</b></a> •
+    <a href="#getting-started"><b>Getting Started</b></a> •
+    <a href="#structure"><b>Structure</b></a>
+  </p>
 </div>
 
-## 📖 Table of Contents
-- [Project Overview](#-project-overview)
-- [Key Features](#-features)
-- [Technology Stack](#-technology-stack)
-- [Entity Relationship Diagram (ERD)](#-entity-relationship-diagram)
-- [Project Structure](#-project-structure)
-- [REST API Reference](#-api-reference)
-- [Getting Started](#-getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Database Setup](#1-mysql-database-configuration)
-  - [Build and Run](#2-build--run-application)
-- [Testing & Verification](#-testing)
-  - [Automated Unit / Functional Tests](#automated-functional-tests)
-  - [Postman API Test Suite](#postman-collection-testing)
-- [Project Deliverables & Screenshots](#-project-deliverables--screenshots)
-- [Author & License](#-author--license)
+---
+
+<a id="overview"></a>
+## 🌟 Executive Overview
+
+**Critter Chronologer** is a production-grade **Spring Boot 3.3.5 / Java 21** Software-as-a-Service (SaaS) REST backend built for animal daycares, veterinary practices, and pet boarding facilities. It models complex relational workflows across **Customers**, **Pets**, **Employees**, and **Multi-Entity Service Schedules** using Spring Data JPA, Hibernate ORM, and MySQL 8.
+
+The architecture strictly decouples the HTTP transport layer from JPA persistence entities via dedicated **Data Transfer Objects (DTOs)**, preventing circular JSON serialization while maintaining full transactional integrity (`@Transactional`) across multi-table operations. An isolated **H2 in-memory** profile powers 9 automated functional tests, complemented by an end-to-end Postman integration collection.
 
 ---
 
-## 🌟 Project Overview
+<a id="features"></a>
+## ✨ Key Features Matrix
 
-**Critter Chronologer** is a Spring Boot-driven backend service providing a complete scheduling and tracking interface for pet care organizations. The system seamlessly handles:
-- **Customer Profiles**: Pet owners and contact details.
-- **Pet Records**: Animal types, birthdates, and special handling instructions.
-- **Staff Management**: Employees with dynamically assigned skills and weekly schedules.
-- **Smart Scheduling**: Event scheduling linking staff, pets, and activities, with automated skill-and-availability matching queries.
-
-All incoming and outgoing web traffic is decoupled from persistence models through dedicated **Data Transfer Objects (DTOs)**, safeguarding domain models from circular references and JSON recursion.
-
----
-
-## 🚀 Features
-
-- 🐶 **Comprehensive Pet Management**: Track pets, pet types (`CAT`, `DOG`, `LIZARD`, `BIRD`, `FISH`, `SNAKE`), notes, and automatically link pets to their respective owners.
-- 👤 **Customer / Owner Portals**: Maintain customer rosters, associate multiple pets per customer, and retrieve customer records directly via pet ID.
-- 🧑‍⚕️ **Staff Competencies & Availability Tracking**:
-  - Employee skill sets (`PETTING`, `WALKING`, `FEEDING`, `MEDICATING`, `SHAVING`, etc.).
-  - Workday availability matrix (`MONDAY` through `SUNDAY`).
-- 🧠 **Intelligent Staff Matching Engine**:
-  - Automatically queries and matches employees who are available on the requested date **AND** possess all required skills for requested services.
-- 📅 **Multi-Entity Appointment Scheduling**:
-  - Create and track complex appointments combining multiple employees, multiple pets, and custom service activities on designated calendar dates.
-  - Query schedules filtered by Pet, Employee, or Customer.
-- 🛡️ **Transactional Integrity**: All business logic transactions utilize `@Transactional` boundaries to guarantee data consistency.
-
----
-
-## 🛠️ Technology Stack
-
-| Category | Technology | Description |
+| Domain | Capability | Implementation Highlights |
 | :--- | :--- | :--- |
-| **Language** | Java 21+ | Modern Java runtime |
-| **Framework** | Spring Boot 3.3.5 | Backend enterprise REST framework |
-| **Persistence** | Spring Data JPA / Hibernate | Object-Relational Mapping (ORM) and repository abstractions |
-| **Database** | MySQL 8.0+ | Production standalone relational database |
-| **Testing DB** | H2 Database Engine | Fast in-memory database for isolated unit testing |
-| **Build Tool** | Apache Maven 3.9+ | Dependency management and build lifecycle |
-| **API Client** | Postman | End-to-end integration test execution |
+| 🐾 **Pet Registry** | Full Pet Lifecycle & Ownership | Supports `CAT`, `DOG`, `LIZARD`, `BIRD`, `FISH`, `SNAKE`, and `OTHER` types with birthdates, care notes, and automatic owner linkage |
+| 👤 **Customer Portal** | Owner Profiles & Reverse Lookups | Manages customer contact rosters, associates multiple pets per owner, and resolves owners directly via `/user/customer/pet/{petId}` |
+| 🧑‍⚕️ **Staff Competency** | Skills & Weekly Availability | Tracks employee competencies (`PETTING`, `WALKING`, `FEEDING`, `MEDICATING`, `SHAVING`) and `DayOfWeek` availability sets |
+| 🧠 **Smart Matching Engine** | Skill + Date Staff Discovery | Filters staff by both requested calendar date (`DayOfWeek`) and full satisfaction of all required `EmployeeSkill` capabilities |
+| 📅 **Multi-Entity Scheduling** | Flexible Appointment Orchestration | Coordinates many-to-many schedules across multiple pets, multiple staff members, and activity sets with queries by Pet, Employee, or Customer |
+| 🛡️ **Clean Layered Design** | DTO Isolation & `@Transactional` | Controllers convert entities to lightweight DTOs; service boundaries ensure atomic persistence across MySQL and H2 test databases |
 
 ---
 
-## 📊 Entity Relationship Diagram
+<a id="architecture"></a>
+## 🏗️ System Architecture & Entity-Relationship Model
 
-The application uses an efficient relational model with foreign keys, join tables for many-to-many relationships, and element collection tables for enums:
+### Layered Spring Boot Request Pipeline
+
+```mermaid
+flowchart LR
+    Client["REST Client / Postman"] --> Ctrl["Controllers (/user, /pet, /schedule)"]
+    Ctrl --> DTO["DTO Mappers (Entity <-> DTO)"]
+    DTO --> Svc["@Transactional Services"]
+    Svc --> Repo["Spring Data JPA Repositories"]
+    Repo --> ORM["Hibernate ORM + HikariCP"]
+    ORM --> MySQL[("MySQL 8.0 (Port 3306)")]
+    ORM -. "Test Profile" .-> H2[("H2 In-Memory DB")]
+
+    style Client fill:#14532d,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+    style Ctrl fill:#166534,stroke:#4ade80,stroke-width:2px,color:#ffffff
+    style DTO fill:#15803d,stroke:#86efac,stroke-width:2px,color:#ffffff
+    style Svc fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+    style Repo fill:#0d9488,stroke:#5eead4,stroke-width:2px,color:#ffffff
+    style ORM fill:#115e59,stroke:#99f6e4,stroke-width:2px,color:#ffffff
+    style MySQL fill:#064e3b,stroke:#10b981,stroke-width:2px,color:#ffffff
+    style H2 fill:#1e293b,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+```
+
+### Relational Entity-Relationship Diagram (ERD)
 
 ```mermaid
 erDiagram
@@ -134,216 +138,190 @@ erDiagram
 
 ---
 
-## 📁 Project Structure
+<a id="screenshots"></a>
+## 📸 Visual Showcase & Verification Proofs
 
-```text
-Critter Chronologer/
-├── starter/critter/
-│   ├── pom.xml                               # Maven project definitions & dependencies
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/com/udacity/jdnd/course3/critter/
-│   │   │   │   ├── CritterApplication.java   # Spring Boot entry point
-│   │   │   │   ├── CritterController.java    # Health check endpoint (/test)
-│   │   │   │   ├── pet/                      # Pet domain module
-│   │   │   │   │   ├── Pet.java              # JPA Entity
-│   │   │   │   │   ├── PetDTO.java           # Data Transfer Object
-│   │   │   │   │   ├── PetType.java          # Animal type enum
-│   │   │   │   │   ├── PetRepository.java    # Spring Data Repository
-│   │   │   │   │   ├── PetService.java       # Pet business logic
-│   │   │   │   │   └── PetController.java    # REST controller (/pet)
-│   │   │   │   ├── schedule/                 # Schedule domain module
-│   │   │   │   │   ├── Schedule.java         # JPA Entity
-│   │   │   │   │   ├── ScheduleDTO.java      # Data Transfer Object
-│   │   │   │   │   ├── ScheduleRepository.java
-│   │   │   │   │   ├── ScheduleService.java  # Scheduling queries & logic
-│   │   │   │   │   └── ScheduleController.java# REST controller (/schedule)
-│   │   │   │   └── user/                     # Users domain module (Customer & Employee)
-│   │   │   │       ├── Customer.java         # JPA Customer Entity
-│   │   │   │       ├── CustomerDTO.java
-│   │   │   │       ├── CustomerRepository.java
-│   │   │   │       ├── CustomerService.java
-│   │   │   │       ├── Employee.java         # JPA Employee Entity
-│   │   │   │       ├── EmployeeDTO.java
-│   │   │   │       ├── EmployeeRequestDTO.java
-│   │   │   │       ├── EmployeeSkill.java    # Skill enum
-│   │   │   │       ├── EmployeeRepository.java
-│   │   │   │       ├── EmployeeService.java  # Availability matching logic
-│   │   │   │       └── UserController.java   # REST controller (/user)
-│   │   │   └── resources/
-│   │   │       ├── application.properties    # MySQL datasource config
-│   │   │       └── Udacity.postman_collection.json # Pre-built API collection
-│   │   └── test/
-│   │       ├── java/com/udacity/jdnd/course3/critter/
-│   │       │   └── CritterFunctionalTest.java# Functional test suite (9 test cases)
-│   │       └── resources/
-│   │           └── application.properties    # H2 in-memory test config
-├── Output & ER Diagram/                      # Project proof & database diagrams
-│   ├── Screenshot 2026-07-07 at 2.40.08 PM.png # Server launch confirmation
-│   ├── Screenshot 2026-07-07 at 2.42.15 PM.png # Complete Database ER Diagram
-│   ├── Screenshot 2026-07-07 at 2.44.09 PM.png # Postman test execution runner
-│   ├── Screenshot 2026-07-07 at 2.44.47 PM.png # 9/9 IntelliJ Functional Tests passed
-│   └── Screenshot 2026-07-07 at 2.49.16 PM.png # Maven build success
-└── README.md
-```
+All live execution proofs, test results, and the reverse-engineered database ERD are archived in [`Output & ER Diagram/`](Output%20%26%20ER%20Diagram/).
+
+| Database Entity-Relationship Diagram (ERD) | Functional Test Suite (9/9 Passing) |
+| :---: | :---: |
+| <img src="Output%20%26%20ER%20Diagram/Screenshot%202026-07-07%20at%202.42.15%E2%80%AFPM.png" alt="Database ER Diagram" width="460" /> | <img src="Output%20%26%20ER%20Diagram/Screenshot%202026-07-07%20at%202.44.47%E2%80%AFPM.png" alt="IntelliJ Functional Tests Passed" width="460" /> |
+| *Generated relational schema with foreign keys & join tables* | *All 9 `CritterFunctionalTest` cases passing in IntelliJ IDEA* |
+
+| Postman Collection Runner (All 200 OK) | Spring Boot Startup & HikariCP Pool |
+| :---: | :---: |
+| <img src="Output%20%26%20ER%20Diagram/Screenshot%202026-07-07%20at%202.44.09%E2%80%AFPM.png" alt="Postman Collection Test Results" width="460" /> | <img src="Output%20%26%20ER%20Diagram/Screenshot%202026-07-07%20at%202.40.08%E2%80%AFPM.png" alt="Spring Boot Server Launch" width="460" /> |
+| *End-to-end Postman suite validating every REST endpoint* | *Embedded Tomcat running on port `8082` connected to MySQL* |
+
+<details>
+<summary><b>🔍 View Additional Build Proof — Maven Spring Boot Build Success</b></summary>
+<br/>
+<div align="center">
+  <img src="Output%20%26%20ER%20Diagram/Screenshot%202026-07-07%20at%202.49.16%E2%80%AFPM.png" alt="Maven Build Success" width="850" />
+  <br/>
+  <em>Clean Maven lifecycle execution with <code>BUILD SUCCESS</code> and <code>EmployeeService</code> availability matching logic.</em>
+</div>
+</details>
 
 ---
 
+<a id="api-reference"></a>
 ## 📡 REST API Reference
 
-Base Server URL: `http://localhost:8082`
+**Base URL:** `http://localhost:8082`
 
-### 👤 Customer Endpoints
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `POST` | `/user/customer` | Save a new customer |
-| `GET` | `/user/customer` | Retrieve list of all registered customers |
-| `GET` | `/user/customer/pet/{petId}` | Retrieve owner of a given pet ID |
+| Domain | Method | Endpoint | Purpose |
+| :--- | :---: | :--- | :--- |
+| **Health** | `GET` | `/test` | Verify Spring Boot startup (`Critter Starter installed successfully`) |
+| **Customer** | `POST` | `/user/customer` | Register a new pet owner and return `CustomerDTO` |
+| **Customer** | `GET` | `/user/customer` | List all customers along with their owned `petIds` |
+| **Customer** | `GET` | `/user/customer/pet/{petId}` | Look up the owner of a specific pet by `petId` |
+| **Employee** | `POST` | `/user/employee` | Create a new employee with skills and optional availability |
+| **Employee** | `POST` | `/user/employee/{employeeId}` | Retrieve an employee profile by `employeeId` |
+| **Employee** | `PUT` | `/user/employee/{employeeId}` | Update an employee's `Set<DayOfWeek>` availability |
+| **Employee** | `GET` | `/user/employee/availability` | Match employees available on requested date with all required skills |
+| **Pet** | `POST` | `/pet` | Persist a new pet and bind it to its `ownerId` |
+| **Pet** | `GET` | `/pet/{petId}` | Fetch a single pet record by `petId` |
+| **Pet** | `GET` | `/pet` | Retrieve all registered pets |
+| **Pet** | `GET` | `/pet/owner/{ownerId}` | Retrieve all pets belonging to a customer |
+| **Schedule** | `POST` | `/schedule` | Schedule pets, employees, and activities on a target date |
+| **Schedule** | `GET` | `/schedule` | List all schedules |
+| **Schedule** | `GET` | `/schedule/pet/{petId}` | Fetch all schedules associated with a specific pet |
+| **Schedule** | `GET` | `/schedule/employee/{employeeId}` | Fetch all schedules assigned to a specific employee |
+| **Schedule** | `GET` | `/schedule/customer/{customerId}` | Fetch all schedules across every pet owned by a customer |
 
-### 🧑‍⚕️ Employee Endpoints
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `POST` | `/user/employee` | Register a new employee |
-| `POST` | `/user/employee/{employeeId}` | Retrieve employee profile by ID |
-| `PUT` | `/user/employee/{employeeId}` | Update an employee's days of availability |
-| `GET` | `/user/employee/availability` | Find employees matching required skills and date |
+### Automated Functional Test Suite (`CritterFunctionalTest`)
 
-### 🐾 Pet Endpoints
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `POST` | `/pet` | Save a new pet and link to owner |
-| `GET` | `/pet/{petId}` | Retrieve pet by ID |
-| `GET` | `/pet` | Retrieve all registered pets |
-| `GET` | `/pet/owner/{ownerId}` | Retrieve all pets owned by customer ID |
-
-### 📅 Schedule Endpoints
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `POST` | `/schedule` | Create a new service schedule |
-| `GET` | `/schedule` | Retrieve all schedules |
-| `GET` | `/schedule/pet/{petId}` | Retrieve all schedules for a specific pet |
-| `GET` | `/schedule/employee/{employeeId}` | Retrieve all schedules for a specific employee |
-| `GET` | `/schedule/customer/{customerId}` | Retrieve all schedules for a specific customer |
+| # | Test Case | Validated Behavior |
+| :---: | :--- | :--- |
+| 1 | `testCreateCustomer` | Customer persistence and auto-generated primary key |
+| 2 | `testCreateEmployee` | Employee creation with `EmployeeSkill` element collection |
+| 3 | `testAddPetsToCustomer` | Pet persistence and bidirectional customer ownership linkage |
+| 4 | `testFindPetsByOwner` | Querying all pets belonging to a given `ownerId` |
+| 5 | `testFindOwnerByPet` | Reverse lookup of `Customer` via owned `Pet` |
+| 6 | `testChangeEmployeeAvailability` | Updating and persisting `DayOfWeek` availability sets |
+| 7 | `testFindEmployeesByServiceAndTime` | Filtering staff matching both requested date and complete skill set |
+| 8 | `testSchedulePetsForServiceWithEmployee` | Creating many-to-many schedules across pets, employees, and skills |
+| 9 | `testFindScheduleByEntities` | Retrieving schedules filtered by Pet, Employee, and Customer |
 
 ---
 
-## 💻 Getting Started
+<a id="tech-stack"></a>
+## 🛠️ Technology Stack
+
+| Layer | Technology | Purpose |
+| :--- | :--- | :--- |
+| **Runtime** | ![Java 21](https://img.shields.io/badge/Java-21+-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | Modern LTS JVM runtime and language features |
+| **Framework** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3.5-6DB33F?style=flat-square&logo=springboot&logoColor=white) | Embedded Tomcat web server, DI container, and REST MVC |
+| **ORM & Data** | ![Hibernate](https://img.shields.io/badge/Spring_Data_JPA-Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) | Entity mapping, `@ElementCollection`, join tables, and repositories |
+| **Production DB** | ![MySQL](https://img.shields.io/badge/MySQL-Connector/J_9.4.0-4479A1?style=flat-square&logo=mysql&logoColor=white) | Persistent relational storage (`Critter_Chronologer_Exam`) |
+| **Test DB** | ![H2](https://img.shields.io/badge/H2-In--Memory-1d4ed8?style=flat-square&logo=databricks&logoColor=white) | Zero-setup isolated relational database for JUnit tests |
+| **Utilities** | ![Guava](https://img.shields.io/badge/Google_Guava-28.1--jre-4285F4?style=flat-square&logo=google&logoColor=white) | Collection utilities and helper constructs |
+| **Build & Test** | ![Maven](https://img.shields.io/badge/Maven-JUnit_5-C71A36?style=flat-square&logo=apachemaven&logoColor=white) | Dependency resolution, compilation, and functional test runner |
+| **API Verification** | ![Postman](https://img.shields.io/badge/Postman-Collection-FF6C37?style=flat-square&logo=postman&logoColor=white) | Automated endpoint integration suite (`Udacity.postman_collection.json`) |
+
+---
+
+<a id="getting-started"></a>
+## 🚀 Getting Started
 
 ### Prerequisites
-- **Java**: JDK 21 or later
-- **Maven**: Version 3.8+
-- **MySQL Server**: Version 8.0+
-- **Postman** (Optional, for API testing)
+- **Java JDK 21+**
+- **Apache Maven 3.8+**
+- **MySQL Server 8.0+** (for running the server locally; tests run standalone against H2)
 
-### 1. MySQL Database Configuration
-Log in to your local MySQL terminal and create the schema:
+### 1. Clone the Repository
+```bash
+git clone https://github.com/j-pushkaraj/Critter-Chronological.git
+cd Critter-Chronological
+```
+
+### 2. Provision MySQL Schema & Configure Properties
+Create the target database in MySQL:
 ```sql
 CREATE DATABASE Critter_Chronologer_Exam;
 ```
 
-Verify your database credentials in `starter/critter/src/main/resources/application.properties`:
+Update your local credentials in `starter/critter/src/main/resources/application.properties`:
 ```properties
 server.port=8082
 spring.jpa.defer-datasource-initialization=true
-
 spring.datasource.url=jdbc:mysql://localhost:3306/Critter_Chronologer_Exam
 spring.datasource.username=root
-spring.datasource.password=YOUR_PASSWORD_HERE
+spring.datasource.password=<YOUR_MYSQL_PASSWORD>
 spring.jpa.hibernate.ddl-auto=update
-
 spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
 ```
 
-### 2. Build & Run Application
-Navigate to the module directory and start the application:
+### 3. Run Automated Functional Tests (H2 In-Memory)
+```bash
+cd starter/critter
+mvn clean test
+```
+
+### 4. Build & Launch the Application
 ```bash
 cd starter/critter
 mvn clean spring-boot:run
 ```
 
-Once started, test the service in your browser or curl:
+Verify the server is live on port `8082`:
 ```bash
 curl http://localhost:8082/test
-```
-*Expected response:*
-```
-Critter Starter installed successfully
+# Output: Critter Starter installed successfully
 ```
 
+### 5. Run the Postman Collection
+Import `starter/critter/src/main/resources/Udacity.postman_collection.json` into Postman and run the collection against `http://localhost:8082`.
+
 ---
 
-## 🧪 Testing
+<a id="structure"></a>
+## 📂 Project Structure
 
-### Automated Functional Tests
-All 9 core functional tests validate entities, repository methods, cascading associations, and matching algorithms:
-
-```bash
-cd starter/critter
-mvn test
+```text
+Critter-Chronological/
+├── Output & ER Diagram/                                  # Verified ERD, test runs, Postman & build proofs
+│   ├── Screenshot 2026-07-07 at 2.40.08 PM.png           # Spring Boot startup & HikariCP pool
+│   ├── Screenshot 2026-07-07 at 2.42.15 PM.png           # Database ER Diagram
+│   ├── Screenshot 2026-07-07 at 2.44.09 PM.png           # Postman collection runner (200 OK)
+│   ├── Screenshot 2026-07-07 at 2.44.47 PM.png           # 9/9 IntelliJ functional tests passing
+│   └── Screenshot 2026-07-07 at 2.49.16 PM.png           # Maven BUILD SUCCESS
+├── starter/
+│   ├── README.md
+│   └── critter/
+│       ├── pom.xml                                       # Spring Boot 3.3.5 / Java 21 Maven POM
+│       └── src/
+│           ├── main/
+│           │   ├── java/com/udacity/jdnd/course3/critter/
+│           │   │   ├── CritterApplication.java           # Spring Boot entry point
+│           │   │   ├── CritterController.java            # Health endpoint (/test)
+│           │   │   ├── pet/                              # Pet entity, DTO, PetType, Repository, Service, Controller
+│           │   │   ├── schedule/                         # Schedule entity, DTO, Repository, Service, Controller
+│           │   │   └── user/                             # Customer & Employee entities, DTOs, Skills, Repos, Services, UserController
+│           │   └── resources/
+│           │       ├── application.properties            # MySQL datasource & port 8082 config
+│           │       └── Udacity.postman_collection.json   # End-to-end Postman test collection
+│           └── test/
+│               ├── java/com/udacity/jdnd/course3/critter/
+│               │   └── CritterFunctionalTest.java        # 9 automated JUnit 5 functional tests
+│               └── resources/
+│                   └── application.properties            # H2 in-memory test profile
+└── README.md
 ```
-
-**Tested Test Cases:**
-1. `testCreateCustomer`: Verifies customer persistence and ID generation.
-2. `testCreateEmployee`: Validates employee creation and skill persistence.
-3. `testAddPetsToCustomer`: Validates pet creation with foreign key assignment to customer.
-4. `testFindPetsByOwner`: Verifies querying multiple pets belonging to an owner.
-5. `testFindOwnerByPet`: Verifies bidirectional lookup of customer via pet association.
-6. `testChangeEmployeeAvailability`: Validates updating employee schedule availability days.
-7. `testFindEmployeesByServiceAndTime`: Confirms skill matching and date-availability filtering.
-8. `testSchedulePetsForServiceWithEmployee`: Validates schedule creation with pets, staff, and activities.
-9. `testFindScheduleByEntities`: Verifies multi-faceted schedule lookups for pets, employees, and customers.
-
-### Postman Collection Testing
-1. Launch **Postman**.
-2. Click **Import** and select `starter/critter/src/main/resources/Udacity.postman_collection.json`.
-3. Run the collection against `http://localhost:8082`.
-4. All endpoints execute and pass with `200 OK`.
-
----
-
-## 📸 Project Deliverables & Screenshots
-
-All execution proofs and architecture diagrams are preserved in the [`Output & ER Diagram`](Output%20%26%20ER%20Diagram/) directory:
-
-### 1. Database Entity-Relationship Diagram (ERD)
-*Generated schema layout illustrating primary keys, foreign keys, and junction tables:*
-
-<div align="center">
-  <img src="Output%20%26%20ER%20Diagram/Screenshot%202026-07-07%20at%202.42.15%E2%80%AFPM.png" alt="Database ER Diagram" width="850"/>
-</div>
-
----
-
-### 2. Unit & Functional Tests Passing (9/9)
-*All 9 test cases in `CritterFunctionalTest` passing in IntelliJ IDEA:*
-
-<div align="center">
-  <img src="Output%20%26%20ER%20Diagram/Screenshot%202026-07-07%20at%202.44.47%E2%80%AFPM.png" alt="IntelliJ Tests Passed" width="850"/>
-</div>
-
----
-
-### 3. Postman Collection Test Execution
-*Complete Postman collection running with 200 OK responses across all endpoints:*
-
-<div align="center">
-  <img src="Output%20%26%20ER%20Diagram/Screenshot%202026-07-07%20at%202.44.09%E2%80%AFPM.png" alt="Postman Results" width="850"/>
-</div>
-
----
-
-### 4. Application Startup & HikariCP Pool
-*Spring Boot Tomcat running on port 8082 connected to MySQL:*
-
-<div align="center">
-  <img src="Output%20%26%20ER%20Diagram/Screenshot%202026-07-07%20at%202.40.08%E2%80%AFPM.png" alt="Spring Boot Startup" width="850"/>
-</div>
 
 ---
 
 ## 👤 Author & License
 
-Developed with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
+<div align="center">
 
-Licensed under the **MIT License**. See `LICENSE` for more information.
+Crafted with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-j--pushkaraj-14532d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/j-pushkaraj)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532d,50:16a34a,100:2dd4bf&height=110&section=footer" width="100%" alt="Footer Wave" />
+</div>
