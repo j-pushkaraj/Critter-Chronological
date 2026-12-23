@@ -1,23 +1,27 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=Critter%20Chronologer&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=Enterprise%20Pet%20Care%20and%20Smart%20Scheduling%20SaaS%20Backend&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Critter Chronologer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532d,50:16a34a,100:2dd4bf&height=210&section=header&text=Critter%20Chronologer&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Enterprise%20Pet%20Care%20and%20Smart%20Scheduling%20SaaS%20Backend&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Critter Chronologer Banner" />
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=760&height=34&lines=Java+21+and+Spring+Boot+3.3+Enterprise+SaaS+Backend;Hibernate+JPA+Persistence+with+MySQL+8+and+DTO+Isolation;Skill-and-Availability+Staff+Routing+Verified+via+Postman" alt="Animated Highlights" />
+  </p>
+
 
   <br/>
 
   <!-- Tech Stack Badges -->
-  <a href="https://openjdk.org/"><img src="https://img.shields.io/badge/Java-21+-1E293B?logo=openjdk&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Java 21+" /></a>
-  <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-3.3.5-1E293B?logo=springboot&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Spring Boot 3.3.5" /></a>
-  <a href="https://hibernate.org/"><img src="https://img.shields.io/badge/Spring_Data_JPA-Hibernate-1E293B?logo=hibernate&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Spring Data JPA" /></a>
-  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-8.0+-1E293B?logo=mysql&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="MySQL 8.0+" /></a>
-  <a href="https://maven.apache.org/"><img src="https://img.shields.io/badge/Apache_Maven-3.9+-1E293B?logo=apachemaven&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Maven" /></a>
-  <a href="https://www.postman.com/"><img src="https://img.shields.io/badge/Postman-Collection-1E293B?logo=postman&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Postman" /></a>
+  <a href="https://openjdk.org/"><img src="https://img.shields.io/badge/Java-21+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21+" /></a>
+  <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-3.3.5-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 3.3.5" /></a>
+  <a href="https://hibernate.org/"><img src="https://img.shields.io/badge/Spring_Data_JPA-Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Spring Data JPA" /></a>
+  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL 8.0+" /></a>
+  <a href="https://maven.apache.org/"><img src="https://img.shields.io/badge/Apache_Maven-3.9+-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" /></a>
+  <a href="https://www.postman.com/"><img src="https://img.shields.io/badge/Postman-Collection-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" /></a>
 
   <br/>
 
   <!-- GitHub Dynamic Badges -->
-  <a href="https://github.com/j-pushkaraj/Critter-Chronological/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Critter-Chronological?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/Critter-Chronological/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Critter-Chronological?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Critter-Chronological?logo=files&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Critter-Chronological?logo=git&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/Critter-Chronological/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Critter-Chronological?style=for-the-badge&color=16a34a&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/Critter-Chronological/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Critter-Chronological?style=for-the-badge&color=0d9488&logo=github" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Critter-Chronological?style=for-the-badge&color=14532d&logo=files&logoColor=white" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Critter-Chronological?style=for-the-badge&color=2dd4bf&logo=git&logoColor=white" alt="Last Commit" />
 
   <br/><br/>
 
@@ -34,22 +38,22 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="overview"></a>
-## Executive Overview
+## 🌟 Executive Overview
 
 **Critter Chronologer** is a production-grade **Spring Boot 3.3.5 / Java 21** Software-as-a-Service (SaaS) REST backend built for animal daycares, veterinary practices, and pet boarding facilities. It models complex relational workflows across **Customers**, **Pets**, **Employees**, and **Multi-Entity Service Schedules** using Spring Data JPA, Hibernate ORM, and MySQL 8.
 
 The architecture strictly decouples the HTTP transport layer from JPA persistence entities via dedicated **Data Transfer Objects (DTOs)**, preventing circular JSON serialization while maintaining full transactional integrity (`@Transactional`) across multi-table operations. An isolated **H2 in-memory** profile powers 9 automated functional tests, complemented by an end-to-end Postman integration collection.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="features"></a>
-## Key Features Matrix
+## ✨ Key Features Matrix
 
 | Domain | Capability | Implementation Highlights |
 | :--- | :--- | :--- |
@@ -61,11 +65,11 @@ The architecture strictly decouples the HTTP transport layer from JPA persistenc
 | 🛡️ **Clean Layered Design** | DTO Isolation & `@Transactional` | Controllers convert entities to lightweight DTOs; service boundaries ensure atomic persistence across MySQL and H2 test databases |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="architecture"></a>
-## System Architecture & Entity-Relationship Model
+## 🏗️ System Architecture & Entity-Relationship Model
 
 ### Layered Spring Boot Request Pipeline
 
@@ -79,14 +83,14 @@ flowchart LR
     ORM --> MySQL[("MySQL 8.0 - Port 3306")]
     ORM -. "Test Profile" .-> H2[("H2 In-Memory DB")]
 
-    style Client fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style Ctrl fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style DTO fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style Svc fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style Repo fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style ORM fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style MySQL fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style H2 fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style Client fill:#14532d,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+    style Ctrl fill:#166534,stroke:#4ade80,stroke-width:2px,color:#ffffff
+    style DTO fill:#15803d,stroke:#86efac,stroke-width:2px,color:#ffffff
+    style Svc fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+    style Repo fill:#0d9488,stroke:#5eead4,stroke-width:2px,color:#ffffff
+    style ORM fill:#115e59,stroke:#99f6e4,stroke-width:2px,color:#ffffff
+    style MySQL fill:#064e3b,stroke:#10b981,stroke-width:2px,color:#ffffff
+    style H2 fill:#1e293b,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
 ```
 
 ### Relational Entity-Relationship Diagram (ERD)
@@ -143,11 +147,11 @@ erDiagram
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="screenshots"></a>
-## Visual Showcase & Verification Proofs
+## 📸 Visual Showcase & Verification Proofs
 
 All live execution proofs, test results, and the reverse-engineered database ERD are archived in [`Output & ER Diagram/`](Output%20%26%20ER%20Diagram/).
 
@@ -172,11 +176,11 @@ All live execution proofs, test results, and the reverse-engineered database ERD
 </details>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="api-reference"></a>
-## REST API Reference
+## 📡 REST API Reference
 
 **Base URL:** `http://localhost:8082`
 
@@ -215,29 +219,29 @@ All live execution proofs, test results, and the reverse-engineered database ERD
 | 9 | `testFindScheduleByEntities` | Retrieving schedules filtered by Pet, Employee, and Customer |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="tech-stack"></a>
-## Technology Stack
+## 🛠️ Technology Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Runtime** | ![Java 21](https://img.shields.io/badge/Java-21+-1E293B?logo=openjdk&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Modern LTS JVM runtime and language features |
-| **Framework** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3.5-1E293B?logo=springboot&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Embedded Tomcat web server, DI container, and REST MVC |
-| **ORM & Data** | ![Hibernate](https://img.shields.io/badge/Spring_Data_JPA-Hibernate-1E293B?logo=hibernate&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Entity mapping, `@ElementCollection`, join tables, and repositories |
-| **Production DB** | ![MySQL](https://img.shields.io/badge/MySQL-Connector/J_9.4.0-1E293B?logo=mysql&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Persistent relational storage (`Critter_Chronologer_Exam`) |
-| **Test DB** | ![H2](https://img.shields.io/badge/H2-In--Memory-1E293B?logo=databricks&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Zero-setup isolated relational database for JUnit tests |
-| **Utilities** | ![Guava](https://img.shields.io/badge/Google_Guava-28.1--jre-1E293B?logo=google&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Collection utilities and helper constructs |
-| **Build & Test** | ![Maven](https://img.shields.io/badge/Maven-JUnit_5-1E293B?logo=apachemaven&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Dependency resolution, compilation, and functional test runner |
-| **API Verification** | ![Postman](https://img.shields.io/badge/Postman-Collection-1E293B?logo=postman&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Automated endpoint integration suite (`Udacity.postman_collection.json`) |
+| **Runtime** | ![Java 21](https://img.shields.io/badge/Java-21+-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | Modern LTS JVM runtime and language features |
+| **Framework** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3.5-6DB33F?style=flat-square&logo=springboot&logoColor=white) | Embedded Tomcat web server, DI container, and REST MVC |
+| **ORM & Data** | ![Hibernate](https://img.shields.io/badge/Spring_Data_JPA-Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) | Entity mapping, `@ElementCollection`, join tables, and repositories |
+| **Production DB** | ![MySQL](https://img.shields.io/badge/MySQL-Connector/J_9.4.0-4479A1?style=flat-square&logo=mysql&logoColor=white) | Persistent relational storage (`Critter_Chronologer_Exam`) |
+| **Test DB** | ![H2](https://img.shields.io/badge/H2-In--Memory-1d4ed8?style=flat-square&logo=databricks&logoColor=white) | Zero-setup isolated relational database for JUnit tests |
+| **Utilities** | ![Guava](https://img.shields.io/badge/Google_Guava-28.1--jre-4285F4?style=flat-square&logo=google&logoColor=white) | Collection utilities and helper constructs |
+| **Build & Test** | ![Maven](https://img.shields.io/badge/Maven-JUnit_5-C71A36?style=flat-square&logo=apachemaven&logoColor=white) | Dependency resolution, compilation, and functional test runner |
+| **API Verification** | ![Postman](https://img.shields.io/badge/Postman-Collection-FF6C37?style=flat-square&logo=postman&logoColor=white) | Automated endpoint integration suite (`Udacity.postman_collection.json`) |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="getting-started"></a>
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - **Java JDK 21+**
@@ -290,11 +294,11 @@ curl http://localhost:8082/test
 Import `starter/critter/src/main/resources/Udacity.postman_collection.json` into Postman and run the collection against `http://localhost:8082`.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="structure"></a>
-## Project Structure
+## 📂 Project Structure
 
 ```text
 Critter-Chronological/
@@ -328,18 +332,18 @@ Critter-Chronological/
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
-## Author & License
+## 👤 Author & License
 
 <div align="center">
 
 Crafted with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-j--pushkaraj-1E293B?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0)](https://github.com/j-pushkaraj)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-j--pushkaraj-14532d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/j-pushkaraj)
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532d,50:16a34a,100:2dd4bf&height=110&section=footer" width="100%" alt="Footer Wave" />
 </div>
